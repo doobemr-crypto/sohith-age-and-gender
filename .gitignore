@@ -39,3 +39,18 @@ user_face_eval.py
 
 # Private datasets
 data/UTKFace/
+
+
+# Unused / oversized checkpoints excluded from deployment remote
+models/faceage_dino_fp32.onnx
+models/gra_net.keras
+models/gra_net_age_balanced.keras
+models/gra_net_age_focus_candidate.keras
+models/gra_net_age_robust.keras
+models/gra_net_paper_utkface.keras
+models/gra_net_v2.keras
+models/paper_fast_benchmark.keras
+models/paper_fast_smoke.keras
+models/paper_smoke.keras
+models/paper_smoke_bounded.keras
+models/research_mobilenet_age.keras
